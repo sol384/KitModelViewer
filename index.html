@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Lúmina Skincare</title>
+
+<link rel="stylesheet" href="styles.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+
+<!-- LOGO SOLO (SIN TEXTO REPETIDO) -->
+<div class="logo">
+  <img src="LuminaLogo.png">
+  <p class="tagline">CUIDADO QUE ILUMINA TU ESENCIA</p>
+</div>
+
+<!-- VISOR -->
+<div class="viewer-container">
+
+  <model-viewer 
+    id="visor"
+    src="kit.glb"
+    auto-rotate
+    camera-controls
+    ar>
+  </model-viewer>
+
+  <div class="info">
+    Arrastra para rotar ✿ Desliza para acercar
+  </div>
+
+</div>
+
+<!-- GALERÍA -->
+<div class="galeria">
+
+  <div class="card" onclick="cambiar('kit.glb')">
+    <img src="kit.png">
+    <span>Kit Completo</span>
+  </div>
+
+  <div class="card" onclick="cambiar('crema.glb')">
+    <img src="crema.png">
+    <span>Crema</span>
+  </div>
+
+  <div class="card" onclick="cambiar('limpiador.glb')">
+    <img src="limpiador.png">
+    <span>Limpiador</span>
+  </div>
+
+  <div class="card" onclick="cambiar('serum.glb')">
+    <img src="serum.png">
+    <span>Sérum</span>
+  </div>
+
+  <div class="card" onclick="cambiar('splash.glb')">
+    <img src="splash.png">
+    <span>Splash</span>
+  </div>
+
+  <div class="card" onclick="cambiar('tonico.glb')">
+    <img src="tonico.png">
+    <span>Tónico</span>
+  </div>
+
+</div>
+
+<!-- FEATURES -->
+<div class="features">
+
+  <div class="feature">
+    <h3>FÓRMULAS AVANZADAS</h3>
+    <p>Ingredientes seleccionados para resultados visibles.</p>
+  </div>
+
+  <div class="feature">
+    <h3>BELLEZA CONSCIENTE</h3>
+    <p>Productos veganos y libres de crueldad animal.</p>
+  </div>
+
+  <div class="feature">
+    <h3>HIDRATACIÓN PROFUNDA</h3>
+    <p>Cuidado intensivo para una piel radiante.</p>
+  </div>
+
+</div>
+
+<script>
+function cambiar(modelo) {
+  document.getElementById("visor").src = modelo;
+}
+</script>
+
+</body>
+</html>
